@@ -1,7 +1,5 @@
 ![RoboColts #15358 and CyberColts #31124 — FIRST Tech Challenge](banner.svg)
 
-# RoboColts FTC 🐎🤖
-
 We are the **RoboColts (#15358)** and **CyberColts (#31124)**, *FIRST*® Tech Challenge (FTC) robotics teams. This organization holds our robot code from each competition season. Every season repo is a fork of the official [FTC Robot Controller SDK](https://github.com/FIRST-Tech-Challenge/FtcRobotController), with all of our team code in `TeamCode/`.
 
 ## Season repositories
