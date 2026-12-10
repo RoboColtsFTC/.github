@@ -1,5 +1,7 @@
 ![RoboColts #15358 and CyberColts #31124 — FIRST Tech Challenge](banner.svg)
 
+# RoboColts FTC 🐎🤖
+
 We are the **RoboColts (#15358)** and **CyberColts (#31124)**, *FIRST*® Tech Challenge (FTC) robotics teams. This organization holds our robot code from each competition season. Every season repo is a fork of the official [FTC Robot Controller SDK](https://github.com/FIRST-Tech-Challenge/FtcRobotController), with all of our team code in `TeamCode/`.
 
 ## Season repositories
@@ -10,6 +12,8 @@ We are the **RoboColts (#15358)** and **CyberColts (#31124)**, *FIRST*® Tech Ch
 | **2025–2026 · DECODE** | [DECODE](https://github.com/RoboColtsFTC/DECODE) | Intakes GREEN/PURPLE artifacts, stores three in a rotating **spindexer**, sorts them by color with a three-sensor voter, and fires them from a dual-flywheel **launcher**. AprilTag auto-aim, Obelisk code reading, and goBILDA Pinpoint odometry. |
 | **2024–2025 · INTO THE DEEP** | [IntoTheDeep](https://github.com/RoboColtsFTC/IntoTheDeep) | Modular `Robot` class with **Arm** and **Climber** subsystems, Road Runner autonomous with three-dead-wheel odometry, and field-centric TeleOp driving through FTCLib. |
 | **2023–2024 · CENTERSTAGE** | [CENTERSTAGE](https://github.com/RoboColtsFTC/CENTERSTAGE) | Drivetrain, manipulator (intake/lift/score), climber, and camera-based **vision** for autonomous, all driven through a central `Robot` class. |
+
+**Documentation:** [docs](https://github.com/RoboColtsFTC/docs) is our shared, season-independent guide: getting started, PID control, Road Runner, vision, hardware, and team process.
 
 **Tools:** [RRPathGen](https://github.com/RoboColtsFTC/RRPathGen) holds Road Runner path-generation tooling for planning autonomous routes.
 
@@ -32,6 +36,8 @@ The code has followed the same pattern every season, so it is easy to move from 
 - [FTC Dashboard](https://acmerobotics.github.io/ftc-dashboard/) for live tuning and telemetry
 
 ## Getting started (new team members)
+
+> 📚 **Start with the [RoboColts docs](https://github.com/RoboColtsFTC/docs)**: setup guides, Java learning resources, and programming guides that apply to every season.
 
 1. Install the latest [Android Studio](https://developer.android.com/studio).
 2. Clone the current season's repo:
